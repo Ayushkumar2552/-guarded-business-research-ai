@@ -1,0 +1,23 @@
+1. STEP LIMIT
+Mock search successful
+BLOCKED: Step limit reached
+
+2. ALLOWED TOOLS
+BLOCKED: Tool not allowed: send_email
+
+3. COST CAP
+BLOCKED: Estimated cost cap: $0.005072 exceeds $0.000001
+
+4. HUMAN APPROVAL
+
+Release destination: /tmp/tmpxsropgcg/release.md
+SHA256: 87a9b1a1bb0f89b05f51e1523b67784be7c52ae0e49e456e5b481dfbee638482
+# Demo report
+BLOCKED: Human approval denied; no release written
+
+Release destination: /tmp/tmpxsropgcg/release.md
+SHA256: 87a9b1a1bb0f89b05f51e1523b67784be7c52ae0e49e456e5b481dfbee638482
+# Demo report
+APPROVED: local release written after consent
+
+All four demonstrations passed (offline).
